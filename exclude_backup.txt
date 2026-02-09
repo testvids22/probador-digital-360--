@@ -1,0 +1,11 @@
+node_modules
+.expo
+.next
+BACKUP_*
+*.log
+.git
+dist
+android\build
+android\.gradle
+ios\build
+ios\Pods
